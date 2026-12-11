@@ -1,153 +1,321 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- CSS only -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3"
-      crossorigin="anonymous"
-    />
-    <!-- JavaScript Bundle with Popper -->
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
-      crossorigin="anonymous"
-    ></script>
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css"
-    />
-    <title>
-      Online Sopping Site For Fastion,Electronic, Home&More | Meesho |
-      meesho.com
-    </title>
-    <link rel="stylesheet" href="css/navbar.css" />
-    <link rel="stylesheet" href="css/popupHover.css" />
-    <link rel="stylesheet" href="css/navbar2.css" />
-    <link rel="stylesheet" href="css/content.css" />
-    <link rel="stylesheet" href="css/shopping.css" />
-    <link rel="stylesheet" href="css/footer.css" />
-    
-    <style>
-      
-      #contents {
-       width: 70vw;
-       box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
-       margin: auto;
-     }
-      #content{
-       width: 90vw;
-       box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
-       margin: auto;
-       margin-bottom: 4rem;
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meesho Style Storefront</title>
+  <style>
+    :root {
+      --meesho-pink: #f43397;
+      --meesho-dark: #222222;
+      --border-light: #e5e5e5;
+      --bg-soft: #f9f9f9;
+    }
 
-     }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
 
-      
+    body {
+      background: #ffffff;
+      color: var(--meesho-dark);
+    }
 
+    /* Header & Search */
+    header {
+      position: sticky;
+      top: 0;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-light);
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      z-index: 10;
+    }
 
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--meesho-pink);
+      text-decoration: none;
+      letter-spacing: -0.5px;
+    }
 
-    </style>
-  </head>
-  <body>
-    <!-- navbar -->
-    <div id="navbar"></div>
+    .search-box {
+      flex: 1;
+      max-width: 460px;
+      display: flex;
+      border: 1px solid #999;
+      border-radius: 4px;
+      overflow: hidden;
+    }
 
-    <!-- navbarSecond -->
-    <div id="navbarSecond"></div>
+    .search-box input {
+      width: 100%;
+      padding: 8px 12px;
+      border: none;
+      outline: none;
+      font-size: 0.95rem;
+    }
 
-    <!-- body of cntent -->
-    <div id="content"></div>
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
 
-    <div id="contents">
-        <h2>Products For You</h2>
-       <div id="ShoppingItems">
-        <!-- <div class="card">
+    .cart-btn {
+      background: var(--meesho-pink);
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: 600;
+    }
 
-                <div class="itemImg">
-                    <img src="https://assets.myntassets.com/f_webp,dpr_1.5,q_60,w_210,c_limit,fl_progressive/assets/images/1700944/2019/6/8/972c9498-3a37-4d5d-976c-4493b4d5c0021559989322793-HRX-by-Hrithik-Roshan-Men-Yellow-Printed-Round-Neck-T-Shirt--1.jpg" alt="">
-                </div>
+    /* Category Bar */
+    .categories {
+      display: flex;
+      gap: 20px;
+      padding: 12px 24px;
+      border-bottom: 1px solid var(--border-light);
+      overflow-x: auto;
+      background: var(--bg-soft);
+    }
 
-                <div class="itemDetail">
-                    <p>Men Cotton Pure Cotton</p>
-                    <p class="itemPrice">
-                    <span>&#8377 549</span>
-                    <span> &#8377 1799</span>
-                    <span>30% off</span>
-                    </p>
-                    <p><i class="bi bi-xbox" style="color: green;">  </i>discount on 1st Order</p>
-                    <p class="delivrey"> Free delivery</p>
-                    <span class="rating">3.8<i class="bi bi-star-fill"></i></span><span>30 review</span>
-                </div>
+    .cat-btn {
+      background: none;
+      border: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      padding-bottom: 4px;
+      border-bottom: 2px solid transparent;
+    }
 
-            </div>
-           -->
-      </div>
-</div>
+    .cat-btn.active,
+    .cat-btn:hover {
+      color: var(--meesho-pink);
+      border-bottom-color: var(--meesho-pink);
+    }
 
-    <!-- footer part -->
-    <div id="footer"></div>
+    /* Main Products Section */
+    main {
+      max-width: 1200px;
+      margin: 24px auto;
+      padding: 0 24px;
+    }
 
-  </body>
-</html>
-<script src="./shoppingData.js"></script>
-<script src="./data.js"></script>
-<script type="module">
-  import navbar from "./components/navbar.js";
-  import navbarSecond from "./components/navbar2.js";
-  import footer from "./components/footer.js";
-  import content from "./components/content.js";
+    h2 {
+      margin-bottom: 16px;
+      font-size: 1.25rem;
+    }
 
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 20px;
+    }
 
+    .card {
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      background: #fff;
+    }
 
-  document.getElementById("navbar").innerHTML = navbar();
-  document.getElementById("navbarSecond").innerHTML = navbarSecond();
-  document.getElementById("footer").innerHTML = footer();
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 6px;
+      background: var(--bg-soft);
+    }
 
-  document.getElementById("content").innerHTML = content();
+    .title {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: #333;
+    }
 
+    .price-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
 
-  //getting data fro local storage
-  let data = JSON.parse(localStorage.getItem("data"))
-console.log(data)
-  document.getElementById("InputNavbar").addEventListener("keypress",search) ;
+    .price {
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
 
+    .delivery {
+      font-size: 0.78rem;
+      background: #f2f2f2;
+      padding: 2px 8px;
+      border-radius: 999px;
+      width: fit-content;
+      color: #555;
+    }
 
-  function search(e){
-    var arr = []
-    if(e.key=="Enter"){
-      var x = document.getElementById("InputNavbar").value
+    .add-btn {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid var(--meesho-pink);
+      background: #fff;
+      color: var(--meesho-pink);
+      border-radius: 4px;
+      font-weight: 600;
+      cursor: pointer;
+    }
 
-        data.map(function(ele){
-          var y = ele.name;
-           var lowercaseOfName =y.toLowerCase()
-           var url = ele.image_url.toLowerCase()
-          
-          if(y==null){
-            console.log("hello")
-          }
+    .add-btn:hover {
+      background: var(--meesho-pink);
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#" class="logo">meesho</a>
+    <div class="search-box">
+      <input
+        id="searchInput"
+        type="text"
+        placeholder="Try Saree, Kurti, or Search by Product Code"
+      />
+    </div>
+    <div class="nav-actions">
+      <span>Become a Supplier</span>
+      <button class="cart-btn" id="cartBtn">Cart (0)</button>
+    </div>
+  </header>
 
-          if(y.includes(x) || lowercaseOfName.includes(x) || url.includes(x) || ele.image_url.includes(x)){
-            arr.push(ele)
-            localStorage.setItem("arr" , JSON.stringify(arr))
+  <nav class="categories" id="categoryBar">
+    <button class="cat-btn active" data-cat="All">All</button>
+    <button class="cat-btn" data-cat="Women Ethnic">Women Ethnic</button>
+    <button class="cat-btn" data-cat="Men">Men</button>
+    <button class="cat-btn" data-cat="Home & Kitchen">Home & Kitchen</button>
+    <button class="cat-btn" data-cat="Electronics">Electronics</button>
+  </nav>
 
-            console.log(ele)
-          }
-    })
-    let match = JSON.parse(localStorage.getItem("arr"))
+  <main>
+    <h2>Products For You</h2>
+    <div class="grid" id="productGrid"></div>
+  </main>
 
-      if(match[0].name.includes(x) || match[0].name.toLowerCase().includes(x) || match[0].image_url.includes(x) || match[0].toLowerCase().image_url.includes(x)){
-        
-        location.href = "SearchShow.html"
-      }else{
-        alert("Search Not Found Try Again")
+  <script>
+    const products = [
+      {
+        id: 1,
+        title: "Floral Printed Georgette Kurti",
+        category: "Women Ethnic",
+        price: 349,
+        delivery: "Free Delivery",
+        img: "https://placeholder.com"
+      },
+      {
+        id: 2,
+        title: "Men's Cotton Casual Shirt",
+        category: "Men",
+        price: 429,
+        delivery: "Free Delivery",
+        img: "https://placeholder.com"
+      },
+      {
+        id: 3,
+        title: "Stainless Steel Masala Box",
+        category: "Home & Kitchen",
+        price: 279,
+        delivery: "Free Delivery",
+        img: "https://placeholder.com"
+      },
+      {
+        id: 4,
+        title: "Wireless Bluetooth Neckband",
+        category: "Electronics",
+        price: 599,
+        delivery: "Free Delivery",
+        img: "https://placeholder.com"
+      }
+    ];
+
+    let selectedCategory = "All";
+    let searchQuery = "";
+    let cartCount = 0;
+
+    const gridEl = document.getElementById("productGrid");
+    const cartBtnEl = document.getElementById("cartBtn");
+    const searchInputEl = document.getElementById("searchInput");
+    const categoryBarEl = document.getElementById("categoryBar");
+
+    function renderProducts() {
+      const filtered = products.filter((item) => {
+        const matchesCat =
+          selectedCategory === "All" || item.category === selectedCategory;
+        const matchesQuery = item.title
+          .toLowerCase()
+          .includes(searchQuery.trim().toLowerCase());
+        return matchesCat && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        gridEl.innerHTML = "<p>No matching products found.</p>";
+        return;
       }
 
+      gridEl.innerHTML = filtered
+        .map(
+          (item) => `
+          <article class="card">
+            <img src="${item.img}" alt="${item.title}" />
+            <div class="title">${item.title}</div>
+            <div class="price-row">
+              <span class="price">₹${item.price}</span>
+            </div>
+            <span class="delivery">${item.delivery}</span>
+            <button class="add-btn" onclick="addToCart()">Add to Cart</button>
+          </article>
+        `
+        )
+        .join("");
     }
-}
 
-</script>
+    function addToCart() {
+      cartCount += 1;
+      cartBtnEl.textContent = `Cart (${cartCount})`;
+    }
+
+    searchInputEl.addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderProducts();
+    });
+
+    categoryBarEl.addEventListener("click", (e) => {
+      if (!e.target.matches(".cat-btn")) return;
+      document
+        .querySelectorAll(".cat-btn")
+        .forEach((btn) => btn.classList.remove("active"));
+      e.target.classList.add("active");
+      selectedCategory = e.target.dataset.cat;
+      renderProducts();
+    });
+
+    renderProducts();
+  </script>
+</body>
+</html>
+
